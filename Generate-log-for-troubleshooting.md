@@ -1,4 +1,5 @@
-#Befor doing these steps you should exit XDM if its already running. To exit XDM goto File->Exit from XDM window.
+### Befor doing these steps you should exit XDM if its already running. To exit XDM goto File->Exit from XDM window.
+### After you are successfully able to start XDM with logging enabled, please reproduce the bug, so that errors appear in the log
 
 If you are on Windows:
 *  Open command prompt from the start menu (type cmd to search in start menu)
