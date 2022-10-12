@@ -1,9 +1,5 @@
 # Frequently asked questions
 
-* ### How do I download entire Youtube playlist?
-
-Simply copy the address of that channel/playlist from browser’s address bar and paste into ‘Download Video’ window. To open ‘Download Video’ Window, goto XDM Menu->File->Download Video or click on the video icon on the toolbar.
-
 
 * ### How do I increase the volume of the movie or songs which I downloaded?
 
