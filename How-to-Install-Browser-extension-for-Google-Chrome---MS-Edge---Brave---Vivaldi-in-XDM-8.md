@@ -50,26 +50,3 @@ On Linux it should be under `/opt/xdman`. Select the `chrome-extension` folder w
 
 ![image](https://user-images.githubusercontent.com/8403090/195414346-180eba08-19aa-47c9-84d8-6ef3882fca1a.png)
 
-***
-* Chrome will ask for extension registration. Please click `Open Xtreme Download Manager`
-
-![image](https://user-images.githubusercontent.com/8403090/195415541-26c42308-56c4-480a-a542-c57e80742cfe.png)
-***
-
-* Close all Browser Windows
-
-***
-
-* Launch the browser again, if the extension is disabled (grayed out), please register the extension manually using following steps
-
-![image](https://user-images.githubusercontent.com/8403090/195416065-874faedb-98cf-42a7-97a6-b3bb6f3e7830.png)
-
-* Open extension page and copy the extension id
-
-![image](https://user-images.githubusercontent.com/8403090/195416407-c4f9d03c-08ad-4df0-a6b1-8c30eb351893.png)
-
-* In XDM go to `Register browser extension` option
-
-![image](https://user-images.githubusercontent.com/8403090/195416739-c6f5d9fa-7e6a-420f-8239-d697488ee7ae.png)
-
-* Paste the browser extension id and click OK. Restart the browser.
