@@ -50,3 +50,9 @@ On Linux it should be under `/opt/xdman`. Select the `chrome-extension` folder w
 
 ![image](https://user-images.githubusercontent.com/8403090/195414346-180eba08-19aa-47c9-84d8-6ef3882fca1a.png)
 
+* The extension should be installed now
+
+* Please Pin the extension to the browser toolbar:
+
+![pin](https://user-images.githubusercontent.com/8403090/223469480-32980702-253e-4674-b9b7-331ea1dabf7e.png)
+
